@@ -1,0 +1,11 @@
+## General
+- Images: https://github.com/rails/rails/blob/main/activestorage/README.md
+
+## User
+- Users: https://github.com/heartcombo/devise
+- User's Name: https://github.com/basecamp/name_of_person
+
+## ETC
+- Tagging: https://github.com/mbleigh/acts-as-taggable-on
+- User Last Seen (Old?): https://github.com/ctide/devise_lastseenable
+- Conversations (Old?): https://github.com/mailboxer/mailboxer
